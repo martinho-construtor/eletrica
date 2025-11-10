@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Martinho Construtor - Serviços elétricos residenciais e comerciais em Porto Alegre. Agende uma visita técnica online ou fale direto no WhatsApp.">
+  <meta name="theme-color" content="#030e07">
+  <link rel="canonical" href="https://seusite.com/">
+  <meta property="og:title" content="Martinho Construtor ⚡ Elétrica em Porto Alegre">
+  <meta property="og:description" content="Serviços elétricos residenciais e comerciais em Porto Alegre. Agende visita técnica ou fale no WhatsApp.">
+  <meta property="og:type" content="local_business">
+  <meta property="og:url" content="https://seusite.com/">
+  <meta property="og:image" content="https://seusite.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://calendly.com">
+  <link rel="preconnect" href="https://assets.calendly.com">
+  <link rel="preconnect" href="https://wa.me">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <title>Martinho Construtor ⚡ Elétrica em Porto Alegre</title>
+
+  <style>
+    :root {
+      --bg: #030e07;
+      --primary: #08ff6a;
+      --text: #e8f6ef;
+      --accent: #0e3d24;
+      --muted: #b8d5c0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, sans-serif;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    .skip-link:focus {
+      left: 10px;
+      top: 10px;
+      width: auto;
+      height: auto;
+      padding: 8px 12px;
+      background: var(--primary);
+      color: #000;
+      border-radius: 4px;
+      z-index: 9999;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header[role="banner"] {
+      background: linear-gradient(90deg, #03120b, #042d18);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--primary);
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    nav[aria-label="Principal"] a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 20px;
+      transition: 0.3s;
+    }
+
+    nav[aria-label="Principal"] a:hover,
+    nav[aria-label="Principal"] a:focus {
+      color: var(--primary);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 64px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.4rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: var(--muted);
+    }
+
+    .btn {
+      background-color: var(--primary);
+      color: #000;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover,
+    .btn:focus {
+      background-color: #04c94f;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(8,255,106,0.12);
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #041c10;
+      border: 1px solid #0a6a36;
+      border-radius: 12px;
+      padding: 20px;
+      transition: 0.3s;
+      text-align: left;
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .card:hover {
+      border-color: var(--primary);
+      transform: scale(1.02);
+    }
+
+    /* Calendly container styling (keeps responsive) */
+    .calendly-container {
+      max-width: 900px;
+      margin: 0 auto;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #04120d;
+      padding: 0;
+    }
+
+    /* fallback button style */
+    .calendly-fallback {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--primary);
+      color: #000;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer[role="contentinfo"] {
+      background: #021108;
+      padding: 30px;
+      text-align: center;
+      border-top: 1px solid var(--accent);
+      color: #aaa;
+    }
+
+    @media (max-width: 600px) {
+      header[role="banner"] {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .hero {
+        padding: 40px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+  <header role="banner">
+    <h1>Martinho Construtor ⚡</h1>
+    <nav aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#agendamento">Agendar</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="main-content" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h2 id="hero-title">Serviços Elétricos em Porto Alegre</h2>
+      <p>Especialista em instalações residenciais, comerciais e redes de dados. Segurança, eficiência e atendimento rápido na palma da tua mão.</p>
+      <a aria-label="Conversar no WhatsApp" title="Falar no WhatsApp" href="https://wa.me/5551997290222?text=Ol%C3%A1%20Martinho!%20Quero%20pedir%20um%20or%C3%A7amento%20de%20el%C3%A9trica." target="_blank" rel="noopener noreferrer" class="btn">Falar no WhatsApp</a>
+    </section>
+
+    <section id="sobre" aria-labelledby="sobre-title">
+      <h2 id="sobre-title">Quem é o Martinho ⚙️</h2>
+      <p>Mais de 10 anos de experiência em elétrica e construção. Atendo Porto Alegre e região com qualidade, agilidade e soluções sob medida pra cada cliente.</p>
+    </section>
+
+    <section id="servicos" aria-labelledby="servicos-title">
+      <h2 id="servicos-title">Serviços oferecidos</h2>
+      <div class="services" role="list">
+        <div class="card" role="listitem">
+          <h3>Instalações Elétricas</h3>
+          <p>Residenciais, prediais e comerciais. Cabeamento, disjuntores, tomadas, iluminação e quadros de força.</p>
+        </div>
+        <div class="card" role="listitem">
+          <h3>Manutenção</h3>
+          <p>Diagnóstico e correção de falhas elétricas, curto-circuitos e sobrecargas.</p>
+        </div>
+        <div class="card" role="listitem">
+          <h3>Redes de Dados</h3>
+          <p>Infraestrutura completa para internet, telefonia e automação residencial.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="agendamento" aria-labelledby="agendamento-title">
+      <h2 id="agendamento-title">Agendar visita técnica</h2>
+      <p>Escolhe um horário que funcione pra ti — o Martinho confirma rapidinho no WhatsApp 😉</p>
+
+      <!-- Calendly inline widget begin -->
+      <div class="calendly-container" aria-live="polite">
+        <div
+          class="calendly-inline-widget"
+          data-url="https://calendly.com/martin-wbreuel/visita-tecnica"
+          style="min-width:320px;height:700px;"
+          aria-label="Calendly: agendamento de visita técnica">
+        </div>
+
+        <!-- Fallback caso o JS não carregue ou esteja desabilitado -->
+        <noscript>
+          <div style="padding:20px;text-align:center;">
+            <p>Para agendar, abra o link do Calendly:</p>
+            <a class="calendly-fallback" href="https://calendly.com/martin-wbreuel/visita-tecnica" target="_blank" rel="noopener noreferrer">Abrir Calendly</a>
+          </div>
+        </noscript>
+      </div>
+      <!-- Calendly inline widget end -->
+
+      <div style="text-align:center;margin-top:24px;">
+        <a
+          class="btn"
+          href="https://wa.me/5551997290222?text=Ol%C3%A1%20Martinho!%20Acabei%20de%20agendar%20uma%20visita%20t%C3%A9cnica%20pelo%20site.%20Podes%20confirmar%20comigo%3F"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Confirmar agendamento no WhatsApp"
+          title="Confirmar no WhatsApp">
+          Confirmar no WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <section id="contato" aria-labelledby="contato-title">
+      <h2 id="contato-title">Contato direto</h2>
+      <p>📍 Porto Alegre - RS<br>
+      📞 <a href="tel:+5551997290222" class="btn" style="text-decoration:none;padding:6px 10px;border-radius:6px;margin-left:6px;">(51) 99729-0222</a><br>
+      💬 Atendimento via WhatsApp e visita técnica com hora marcada.</p>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>© 2025 Martinho Construtor — Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Calendly widget script (carrega assíncrono) -->
+  <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+  <!-- JSON-LD LocalBusiness for SEO / rich results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Electrician",
+    "name": "Martinho Construtor",
+    "description": "Serviços elétricos residenciais e comerciais em Porto Alegre. Agende visita técnica ou fale no WhatsApp.",
+    "url": "https://seusite.com/",
+    "telephone": "+55-51-99729-0222",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Porto Alegre",
+      "addressRegion": "RS",
+      "addressCountry": "BR"
+    },
+    "openingHours": "Mo,Tu,We,Th,Fr 08:00-18:00",
+    "sameAs": [
+      "https://wa.me/5551997290222"
+    ]
+  }
+  </script>
+
+</body>
+</html>
